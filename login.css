@@ -1,0 +1,189 @@
+:root {
+    --primary-red: #6f0000; 
+    --light-bg: #ffffff;
+    --text-dark: #333333;
+    --text-light: #666666;
+    --border-color: #6f0000;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #6f0000;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-container {
+    display: flex;
+    background-color: var(--light-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 1100px;
+    width: 90%;
+    overflow: hidden;
+}
+
+
+.login-form-side {
+    padding: 60px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome-heading {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+}
+
+.welcome-text {
+    color: var(--text-light);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 0.9em;
+}
+
+.remember-me input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.forgot-password {
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+
+.sign-in-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-red);
+    color: var(--light-bg);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: background-color 0.2s;
+}
+
+.sign-in-btn:hover {
+    background-color: #6f0000;
+}
+
+.sign-in-google-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.sign-in-google-btn:hover {
+    background-color: #f7f7f7;
+}
+
+.google-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+
+.sign-in-google-btn .google-icon {
+    background-color: white; 
+    border-radius: 50%;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="%234285F4" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.91 3.57 30.14 0 24 0 15.6 0 8.04 4.14 3.2 10.38l7.98 6.19C12.78 12.06 17.9 9.5 24 9.5z"/><path fill="%2334A853" d="M46.7 24.34a2.22 2.22 0 0 1-.07 1.23l-7.29 1c-.81 4.77-5.11 8.35-10.19 8.35-6.1 0-11.23-4.34-13.38-10.15l-7.98 6.19C8.04 43.86 15.6 48 24 48c7.4 0 13.91-2.9 18.78-7.65L46.7 24.34z"/><path fill="%23FBBC05" d="M10.96 28.52c-.62-1.84-.96-3.81-.96-5.82s.34-3.98.96-5.82l-7.98-6.19C3.14 14.02 0 18.8 0 24c0 5.2.82 9.98 2.88 14.01l7.98-6.19z"/><path fill="%23EA4335" d="M24 19.5c3.08 0 5.86 1.27 7.8 3.32l5.58-5.58C36.91 14.51 31.06 12 24 12c-6.1 0-11.23 4.34-13.38 10.15l7.98 6.19C18.1 23.84 21 19.5 24 19.5z"/></svg>');
+    background-size: contain;
+}
+
+.signup-prompt {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--text-light);
+    font-size: 0.9em;
+}
+
+.signup-link {
+    color: var(--primary-red);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+.image-side {
+    width: 50%;
+    max-height: 100%;
+    overflow: hidden;
+}
+
+.image-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+
+
+@media (max-width: 992px) {
+    .login-container {
+        flex-direction: column;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .login-form-side,
+    .image-side {
+        width: 100%;
+        padding: 40px;
+    }
+
+    .image-side {
+        display: none; 
+    }
+}
